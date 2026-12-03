@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Raw data and source documents
+DATA/raw/*
+DATA/references/*
+!DATA/raw/.gitkeep
+!DATA/references/.gitkeep
+
+# Processed data
+DATA/processed/*
+!DATA/processed/.gitkeep
