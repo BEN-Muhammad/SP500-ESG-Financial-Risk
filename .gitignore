@@ -23,3 +23,6 @@ DATA/processed/*
 !DATA/processed/.gitkeep
 DATA/integrated/*
 !DATA/integrated/.gitkeep
+# Feature engineering datasets
+DATA/features/*
+!DATA/features/.gitkeep
