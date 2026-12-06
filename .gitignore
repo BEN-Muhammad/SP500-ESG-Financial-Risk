@@ -21,3 +21,5 @@ DATA/references/*
 # Processed data
 DATA/processed/*
 !DATA/processed/.gitkeep
+DATA/integrated/*
+!DATA/integrated/.gitkeep
