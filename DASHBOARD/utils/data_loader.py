@@ -1,15 +1,9 @@
-"""
-Chargement des données du dashboard ESG.
-Les chemins sont définis relativement au projet.
-"""
-
 from pathlib import Path
-
 import pandas as pd
 import streamlit as st
 
 
-# Répertoires du projet
+# 1. Chemins relatifs du projet
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 DATA_DIR = PROJECT_ROOT / "DATA"
@@ -21,9 +15,9 @@ TABLES_DIR = REPORT_DIR / "tables"
 ASSETS_DIR = PROJECT_ROOT / "DASHBOARD" / "assets"
 
 
+# 2. Chargement de la base d'analyse
 @st.cache_data
 def load_analysis_data():
-    """Charge la base principale des entreprises."""
 
     return pd.read_csv(
         FEATURES_DIR / "analysis_dataset.csv",
@@ -31,19 +25,19 @@ def load_analysis_data():
     )
 
 
+# 3. Chargement des données boursières optimisées
 @st.cache_data
 def load_daily_returns():
-    """Charge les rendements boursiers journaliers."""
 
     return pd.read_csv(
-        FEATURES_DIR / "daily_returns.csv",
+        FEATURES_DIR / "dashboard_market.csv",
         parse_dates=["date"]
     )
 
 
+# 4. Chargement des résultats statistiques
 @st.cache_data
 def load_report_table(name):
-    """Charge un tableau de résultats."""
 
     return pd.read_csv(
         TABLES_DIR / f"{name}.csv"
