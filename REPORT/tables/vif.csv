@@ -1,0 +1,14 @@
+﻿,Variable,VIF
+6,C(sector)[T.Industrials],5.944440712692504
+4,C(sector)[T.Financials],5.473874968038815
+7,C(sector)[T.Information Technology],5.157564130615773
+5,C(sector)[T.Health Care],4.88761600227126
+1,C(sector)[T.Consumer Discretionary],4.499778841848385
+2,C(sector)[T.Consumer Staples],3.490331209144708
+9,C(sector)[T.Real Estate],3.07190622394857
+10,C(sector)[T.Utilities],2.932447006539279
+3,C(sector)[T.Energy],2.6914294858045147
+8,C(sector)[T.Materials],2.3682912638808196
+11,esg_risk,1.6870373412078041
+12,firm_size,1.6162909656680031
+13,roa,1.404416012985599

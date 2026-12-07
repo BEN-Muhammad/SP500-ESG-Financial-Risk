@@ -1,0 +1,12 @@
+﻿sector,Effectif initial,Effectif retenu,Effectif exclu,Couverture (%)
+Communication Services,11,11,0,100.0
+Consumer Discretionary,42,41,1,97.61904761904762
+Consumer Staples,29,28,1,96.55172413793103
+Energy,17,17,0,100.0
+Financials,62,60,2,96.7741935483871
+Health Care,49,48,1,97.95918367346938
+Industrials,62,59,3,95.16129032258065
+Information Technology,51,50,1,98.0392156862745
+Materials,19,14,5,73.68421052631578
+Real Estate,26,21,5,80.76923076923077
+Utilities,27,21,6,77.77777777777779

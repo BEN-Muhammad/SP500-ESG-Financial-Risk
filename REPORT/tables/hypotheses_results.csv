@@ -1,0 +1,7 @@
+﻿Hypothèse,Indicateur,Signe attendu,Coefficient ESG,P-value ajustée,Signe observé,Conclusion
+H1a,Volatilité,+,0.0031882835165241447,3.182275494947399e-05,+,Soutenue
+H1b,Bêta,+,0.006907140730974746,0.011571693362601934,+,Soutenue
+H1c,Perte maximale,+,0.004364943108937218,0.000619334165606412,+,Soutenue
+H2a,Rendement,-,-0.0003346725081467697,1.0,-,Non soutenue
+H2b,Sharpe,-,-0.0016693869187859992,1.0,-,Non soutenue
+H2c,Alpha,-,-2.3371824323324488e-05,1.0,-,Non soutenue
